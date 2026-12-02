@@ -10,4 +10,4 @@ I stay hands-on from decision to delivery: product + design + code, often with [
 
 📫 How to reach me
 
-You can contact me through my [website](https://mathieu-eustachy.com/#contact-form) or drop me a message on [LinkedIn](https://www.linkedin.com/in/mathieu-eustachy/).
+You can contact me through my [![Website](https://img.shields.io/badge/Website-mathieu--eustachy.com-informational?style=flat&logo=rubyonrails&logoColor=white&labelColor=%23cc0000&color=%23f5f5f5)](https://mathieu-eustachy.com/) or drop me a message on [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&labelColor=%230a66c2&color=%23f5f5f5)](https://www.linkedin.com/in/mathieu-eustachy/).
